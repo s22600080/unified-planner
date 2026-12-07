@@ -1,5 +1,7 @@
 # unified-planner
 
+> **보관용 안내**: 이 저장소는 단일 HTML 통합 버전입니다. 계정 기반의 최신 구현은 [curriculum-routine-v3](https://github.com/s22600080/curriculum-routine-v3)를 보세요.
+
 커리큘럼 루틴 워크스페이스 + 디지털 플래너를 하나로 통합한 **단일 HTML 웹 앱**.
 
 ## 소개
@@ -7,7 +9,7 @@
 2026-12-03 통합(G-40): `digital_planner (1).html`의 5일 주간표를 커리큘럼 루틴 워크스페이스 앱에 탭으로 추가했습니다. 원본 2개는 그대로 보존하고, 산출물은 `index.html` 한 파일로 동작합니다.
 
 - 통합 소스(읽기 전용): `digital_planner (1).html`, `curriculum-routine/index.html`
-- 산출물: `index.html` (~154 KB, 외부 라이브러리 없음)
+- 산출물: `index.html` (~154 KB). 외부 라이브러리는 PDF 가져오기에 쓰는 pdf.js(cdnjs) 하나뿐이며, PDF 기능을 쓸 때만 필요합니다. 나머지는 오프라인으로 동작합니다.
 - 원본 백업: `_backup/` (저장소에는 포함하지 않음)
 
 ## 주요 기능
@@ -27,7 +29,7 @@
 
 ## 기술 스택
 
-HTML + CSS + Vanilla JavaScript (단일 파일), `localStorage` 영속화
+HTML + CSS + Vanilla JavaScript (단일 파일), `localStorage` 영속화. PDF 가져오기에만 pdf.js 3.11.174를 CDN에서 불러옵니다(무결성 해시 미적용).
 
 ## 설치 / 실행
 
@@ -44,3 +46,14 @@ npx serve .
 ## 라이선스
 
 MIT
+
+## 관련 저장소 (같은 앱의 다른 구현)
+
+"커리큘럼 루틴"은 아래처럼 여러 방식으로 만들어져 있습니다. 어느 쪽을 이어서 개발할지 정하면 이 표의 상태 칸에 적어 두세요.
+
+| 저장소 | 구현 | 데이터 저장 | 상태 |
+|---|---|---|---|
+| [curriculum-routine-v3](https://github.com/s22600080/curriculum-routine-v3) | React(단일 HTML) + FastAPI + PostgreSQL, PWA | 서버(계정별, 여러 기기 동기화) | 배포 중 |
+| [curriculum-app](https://github.com/s22600080/curriculum-app) | Expo / React Native + Supabase | Supabase(익명 로그인) | 초기 단계 |
+| [unified-planner](https://github.com/s22600080/unified-planner) | 순수 JS 단일 HTML | 브라우저 `localStorage` | 배포 중 |
+| [mycurren](https://github.com/s22600080/mycurren) | 순수 JS 단일 HTML | 브라우저 `localStorage` | 배포 종료 |
