@@ -1,5 +1,7 @@
 # unified-planner
 
+> **보관용 안내**: 이 저장소는 단일 HTML 통합 버전입니다. 계정 기반의 최신 구현은 [curriculum-routine-v3](https://github.com/s22600080/curriculum-routine-v3)를 보세요.
+
 커리큘럼 루틴 워크스페이스 + 디지털 플래너를 하나로 통합한 **단일 HTML 웹 앱**.
 
 ## 소개
