@@ -17,6 +17,14 @@
 - 데이터 격리: 통합 앱은 `cr1`(`cr1_bk`, `cr1_fx`, `cr1_tm`, `cr1_ts`) 키 사용
 - 서버 불필요 — 브라우저에서 바로 실행
 
+## 원본 워크스페이스 HTML (workspace/)
+
+통합 전 원본 파일을 참고용으로 보관합니다. 실행은 루트 index.html을 사용하세요.
+
+- workspace/커리큘럼 루틴 워크스페이스 최종.html — 워크스페이스 최종본
+- workspace/커리큘럼 루틴 워크스페이스 루틴실제.html — 실기본
+- workspace/MyCurren_통합_플래너_v2.html — MyCurren 통합 플래너 v2
+
 ## 기술 스택
 
 HTML + CSS + Vanilla JavaScript (단일 파일), `localStorage` 영속화
